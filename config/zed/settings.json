@@ -48,7 +48,7 @@
     },
     "theme": {
         "mode": "system",
-        "dark": "Cobalt",
+        "dark": "GitHub Dark",
         "light": "One Light",
     },
     "autosave": {
