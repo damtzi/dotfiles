@@ -27,7 +27,6 @@ Personal dotfiles for macOS, managed with automated setup scripts.
 - **Zed** - Editor settings with LSP, formatter, agent config
 - **OpenCode** - AI agent config with custom instructions and skills
 - **Claude Code** - AI agent config with shared instructions
-- **Warp** - Terminal emulator with keybindings, launch configs, and custom themes
 - **Ghostty** - Terminal emulator config
 - **Pi** - Custom light/dark themes, extensions, and skills for the Pi coding agent
 - **Amp** - Remote thread creation settings
@@ -147,7 +146,6 @@ source ~/.zshrc
 │   ├── zed/           # Zed editor settings
 │   ├── opencode/      # OpenCode AI agent config
 │   ├── claude/        # Claude Code config
-│   ├── warp/          # Warp terminal config (keybindings, launch configs, themes)
 │   ├── ghostty/       # Ghostty terminal config
 │   ├── gh/            # GitHub CLI config
 │   ├── pi/            # Pi coding agent config (themes/extensions)
@@ -259,7 +257,7 @@ Templates are provided in the repo (`.example` files).
 
 - **Shell**: zsh with oh-my-zsh (git, zsh-syntax-highlighting, zsh-autosuggestions, gpg-agent)
 - **Prompt**: Starship
-- **Terminal**: Ghostty and Warp
+- **Terminal**: Ghostty
 - **Editor**: Zed
 - **AI Agent**: OpenCode, Claude Code
 - **Package Manager**: Homebrew, pnpm
