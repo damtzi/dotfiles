@@ -5,7 +5,7 @@
         "edit": "allow",
         "webfetch": "allow"
     },
-    "plugin": ["@sveltejs/opencode", "@warp-dot-dev/opencode-warp"],
+    "plugin": ["@sveltejs/opencode"],
     "mcp": {
         "context7": {
             "type": "remote",

@@ -83,38 +83,6 @@ link_file "$DOTFILES_DIR/config/codex/AGENTS.md" "$HOME/.codex/AGENTS.md"
 # GitHub CLI
 link_file "$DOTFILES_DIR/config/gh" "$HOME/.config/gh"
 
-# Warp
-link_file "$DOTFILES_DIR/config/warp" "$HOME/.warp"
-
-# Cursor
-if [[ -L "$HOME/.cursor" ]] && [[ "$(readlink "$HOME/.cursor")" == "$DOTFILES_DIR/config/cursor" ]]; then
-    log_warning "Migrating old Cursor directory symlink to real ~/.cursor"
-    rm "$HOME/.cursor"
-    mkdir -p "$HOME/.cursor"
-    shopt -s dotglob nullglob
-    for item in "$DOTFILES_DIR/config/cursor"/*; do
-        name="$(basename "$item")"
-        case "$name" in
-            .gitignore|rules|commands|skills) continue ;;
-        esac
-        if [[ ! -e "$HOME/.cursor/$name" ]]; then
-            mv "$item" "$HOME/.cursor/$name"
-        fi
-    done
-    shopt -u dotglob nullglob
-else
-    mkdir -p "$HOME/.cursor"
-fi
-
-link_file "$DOTFILES_DIR/config/cursor/rules" "$HOME/.cursor/rules"
-link_file "$DOTFILES_DIR/config/cursor/commands" "$HOME/.cursor/commands"
-
-# Cursor discovers shared skills through ~/.agents/skills. Remove the old,
-# repo-managed Cursor-specific skills link to avoid duplicate discovery.
-if [[ -L "$HOME/.cursor/skills" ]] && [[ "$(readlink "$HOME/.cursor/skills")" == "$DOTFILES_DIR/config/cursor/skills" ]]; then
-    rm "$HOME/.cursor/skills"
-fi
-
 # SSH config
 log_header "SSH Configuration"
 link_file "$DOTFILES_DIR/config/ssh_config" "$HOME/.ssh/config"

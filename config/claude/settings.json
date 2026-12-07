@@ -56,16 +56,9 @@
     "command": "bash '/Users/damitzi/.dotfiles/config/claude/statusline.sh'"
   },
   "enabledPlugins": {
-    "warp@claude-code-warp": true,
     "paper-desktop@paper": true
   },
   "extraKnownMarketplaces": {
-    "claude-code-warp": {
-      "source": {
-        "source": "github",
-        "repo": "warpdotdev/claude-code-warp"
-      }
-    },
     "paper": {
       "source": {
         "source": "github",

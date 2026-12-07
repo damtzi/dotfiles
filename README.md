@@ -14,7 +14,7 @@ Personal dotfiles for macOS, managed with automated setup scripts.
 
 ### Shell Configuration
 - **Zsh** - Main shell with oh-my-zsh, syntax highlighting, autosuggestions
-- **Starship** - Modern prompt for interactive shells, including Ghostty and Warp
+- **Starship** - Modern prompt for interactive shells, including Rex and Ghostty
 - **Bash** - Compatibility configs
 
 ### Development Tools
@@ -227,7 +227,7 @@ Shared instructions live in the root `AGENTS.md`. Harness-specific files link to
 
 `config/agents/skills/` is the single source of truth for globally installed skills.
 
-- `~/.agents` links to `config/agents/`, which is discovered by Amp, Codex, Cursor, OpenCode, and Pi
+- `~/.agents` links to `config/agents/`, which is discovered by Amp, Codex, OpenCode, and Pi
 - `~/.claude/skills` links to `config/agents/skills/` for compatibility
 - Amp's User Skills repository mirrors `config/agents/skills/` so the same skills are available in orbs
 
