@@ -61,6 +61,9 @@ link_file "$DOTFILES_DIR/config/amp/settings.json" "$HOME/.config/amp/settings.j
 # Ghostty
 link_file "$DOTFILES_DIR/config/ghostty" "$HOME/.config/ghostty"
 
+# Rex
+link_file "$DOTFILES_DIR/config/rex" "$HOME/.config/rex"
+
 # Zed
 link_file "$DOTFILES_DIR/config/zed" "$HOME/.config/zed"
 

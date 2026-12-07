@@ -1,0 +1,10 @@
+-- Rex configuration
+-- Docs: https://www.superlogical.com/rex/docs/customize/config
+--
+-- Holds key bindings (rex.bind / rex.unbind), custom actions (rex.action),
+-- hosts (rex.host) and settings (rex.set). Split config with require("name"),
+-- which loads name.lua from this directory.
+--
+-- Appearance (font, theme, padding) is set in Rex.app > Settings, not here.
+--
+-- After editing, run: rex config reload
