@@ -45,3 +45,4 @@ node_modules/
 
 # Claude Code synced account skills (generated)
 config/agents/skills/synced/
+config/agents/skills/.trash/
