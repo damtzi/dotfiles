@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "paper": {
+      "command": "/Users/damitzi/.paper/bin/paper",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
